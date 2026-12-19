@@ -1,26 +1,28 @@
 # 9311-9310: Introduction to Game Design and Development
+Name: Karina Cassandra M. Dig
+Year: BSIT-GD 2nd Year
 
 This repository contains coursework, exercises, and practical software projects for Introduction to Game Design and Development-Lab for **Academic Year 2026-2027, 1st Semester**.
 
 ## Course Overview
 
-##Course Description
+## Course Description
 
 This course introduces students to the fundamental concepts, principles, and processes of game design and development. It covers the essential elements of game creation, including game concepts, mechanics, rules, storytelling, character design, user interface, level design, graphics, animation, sound, and player interaction.
 
 Students will explore game development programming, focusing on the application of programming logic, object-oriented concepts, physics, collision detection, and event-driven programming in developing interactive games. Using the Godot Engine and GDScript as the primary development tools, students will gain hands-on experience in designing, developing, testing, and refining 2D and introductory 3D games.
 
 The course emphasizes creativity, logical thinking, problem-solving, collaboration, and practical application through laboratory exercises and project-based activities. By the end of the course, students are expected to conceptualize, design, and develop a functional game that demonstrates their understanding of game design principles, programming techniques, and the game development process.
-Weeks	Topics                                          Technology
-1–2	Introduction to Game Design and Development      Godot
-3–4	Game Mechanics, Rules, and Game Design Documents   Godot
-5–6	Programming Fundamentals for Games			          GDScript
-7–8	2D Game Development and Sprite Animation		      Godot, Piskel
-9–10	Physics, Collision Detection, and Player Movement	Godot
-11–12	Game UI, Audio, and Scene Management			      Godot
-13–14	Introduction to 3D Game Development			        Godot, Blender
-15–16	Game Testing, Debugging, and Optimization		    Godot, GitHub
-17–18	Final Game Development Project	                Godot
+Weeks Topics                                          Technology
+1–2 Introduction to Game Design and Development      Godot
+3–4 Game Mechanics, Rules, and Game Design Documents   Godot
+5–6 Programming Fundamentals for Games			          GDScript
+7–8 2D Game Development and Sprite Animation		      Godot, Piskel
+9–10 Physics, Collision Detection, and Player Movement	Godot
+11–12 Game UI, Audio, and Scene Management			      Godot
+13–14 Introduction to 3D Game Development			        Godot, Blender
+15–16 Game Testing, Debugging, and Optimization		    Godot, GitHub
+17–18 Final Game Development Project	                Godot
 
 ##Five major learning areas:
 1. Game Design Fundamentals – Game concepts, mechanics, rules, storytelling, and player experience.
